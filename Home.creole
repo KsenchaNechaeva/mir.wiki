@@ -1,3 +1,7 @@
 Нечаева Ксения Олеговна
 Э-38-14о
 "Бизнес-информатика"
+
+* https://github.com/KsenchaNechaeva/mir.git/Lab1/journal.html
+
+* https://github.com/KsenchaNechaeva/mir.git/Lab2/journal.html
